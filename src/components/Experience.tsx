@@ -3,63 +3,48 @@ import { Briefcase, GraduationCap, BookOpen } from "lucide-react";
 
 const Experience = () => {
   const experiences = [
-    {
-      type: "work",
-      title: "Full Stack Developer",
-      organization: "Bigfix Integrated Technologies (Hybrid)",
-      period: "Sept 2025 - April 2026",
-      description:
-        "Contributed to the development and maintenance of enterprise ERP applications. Built scalable REST APIs and developed responsive frontend interfaces using React.js. Improved performance of existing systems including a school management platform. Optimized backend processes and database queries for efficiency and scalability. Collaborated with cross-functional teams in a hybrid environment to deliver production-ready solutions.",
-    },
-    {
-      type: "work",
-      title: "Full Stack Developer",
-      organization: "KornerSpot (Remote - Contract)",
-      period: "Sept 2025 - Feb 2026",
-      description:
-        "Contributed to the development of a Nigerian dating platform, implementing QuickDate script fixes, AI-powered features for profile/bio help and messaging, email and social marketing campaigns, affiliate system integration, and real-time features like reverse matches. Ensured timely delivery, code ownership, and adherence to client workflows.",
-    },
-    // {
-    //   type: "work",
-    //   title: "Full Stack / Frontend Developer",
-    //   organization: "Infytel Communication Ltd (Hybrid)",
-    //   period: "Feb 2024 - April 2025",
-    //   description:
-    //     "Built a large-scale Payroll and HR Management application, implementing payroll features, employee workflows, and reporting modules. Optimized PostgreSQL database performance and contributed to scalable architecture.",
-    // },
-    // {
-    //   type: "work",
-    //   title: "Full-Stack / Frontend Developer",
-    //   organization: "Infytel Communication Ltd (Hybrid)",
-    //   period: "Nov 2023 - Aug 2024",
-    //   description:
-    //     "Developed HR Management, Payroll, and CRM features for an internal EIS platform, optimized frontend components, and debugged the mobile-first employee portal.",
-    // },
-    // {
-    //   type: "work",
-    //   title: "Full-Stack / Frontend Developer",
-    //   organization: "Hantek Digital Consult (Onsite)",
-    //   period: "Aug 2019 – May 2022",
-    //   description:
-    //     "Built and deployed an e-commerce platform with secure user authentication, delivered multiple client websites and internal tools using PHP and MySQL, and collaborated with the UI/UX team to create responsive frontend interfaces.",
-    // },
-    {
-      type: "education",
-      title: "HND in Computer Science",
-      organization: "Lagos State Polytechnic",
-      period: "2022 - 2024",
-      description: "Focused on software engineering, algorithms, and web development.",
-    },
-    {
-      type: "training",
-      title: "Software Engineering Training",
-      organization: "Hantek Digital Consult",
-      location: "Lagos",
-      period: "2021 - 2023",
-      description:
-        "Completed hands-on training in software development, covering web development, backend integration, and project-based application building.",
-    },
-  ];
+  {
+    type: "work",
+    title: "Software Engineer",
+    organization: "JT Rides (HOP Mobile Transport Limited)",
+    period: "",
+    description:
+      "Develop and maintain transportation and ride-hailing software systems. Build REST APIs, fleet management features, and responsive interfaces using Java, Spring Boot, React.js, and TypeScript. Manage AWS-hosted applications, TMS, VSS, dashcam, and QR-code systems. Develop CMS functionality, integrate third-party services, and support cloud infrastructure, deployments, and production troubleshooting.",
+  },
+  {
+    type: "work",
+    title: "Full Stack Developer",
+    organization: "Bigfix Integrated Technologies (Hybrid)",
+    period: "",
+    description:
+      "Contributed to the development and maintenance of enterprise ERP applications used by over 500 employees. Designed, developed, documented, and tested 40+ RESTful APIs using Laravel and PostgreSQL. Built responsive frontend interfaces using React.js. Improved existing systems, including a school management platform. Reduced API response time by 35% through database optimization. Collaborated with cross-functional teams through Agile development, code reviews, and production deployments.",
+  },
+  {
+    type: "work",
+    title: "Full Stack Developer",
+    organization: "KornerSpot (Remote - Contract, Part-Time)",
+    period: "",
+    description:
+      "Developed and maintained a Nigerian online dating platform. Implemented AI-powered profile recommendation and messaging features. Integrated email marketing and affiliate management systems. Built real-time application features to improve user engagement. Integrated third-party APIs and collaborated with remote teams using Git-based development workflows. Participated in debugging and production issue resolution.",
+  },
+  {
+    type: "education",
+    title: "HND in Computer Science",
+    organization: "Lagos State Polytechnic",
+    period: "2022 - 2024",
+    description:
+      "Focused on software engineering, algorithms, and web development.",
+  },
+  {
+    type: "training",
+    title: "Software Engineering Training",
+    organization: "Hantek Digital Consult",
+    location: "Lagos",
+    period: "2021 - 2023",
+    description:
+      "Completed hands-on training in software development, covering web development, backend integration, and project-based application building.",
+  },
+];
 
   const getIcon = (type: string) => {
     switch (type) {
