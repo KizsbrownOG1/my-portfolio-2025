@@ -27,7 +27,7 @@ const Footer = () => {
               <Github size={20} />
             </a>
             <a
-              href="https://www.linkedin.com/in/chibuike-goodluck-3005a2359"
+              href="https://www.linkedin.com/in/chibuike-goodluck-236b60427"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-accent transition-colors"

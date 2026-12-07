@@ -76,7 +76,7 @@ const Hero = () => {
                 <Github size={24} />
               </a>
               <a
-                href="https://www.linkedin.com/in/chibuike-goodluck-3005a2359"
+                href="https://www.linkedin.com/in/chibuike-goodluck-236b60427"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white hover:text-accent transition-colors"
